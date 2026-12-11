@@ -31,6 +31,7 @@ def solve(items, capacity, total_weight, total_value):
         for x in range(total_value, -1, -1):
             if dp[x] <= capacity:
                 return x
+    # Enumerate only subsets that can still fit in the knapsack.
     def subsets(part):
         pairs = [(0, 0)]
         for w, v in part:
